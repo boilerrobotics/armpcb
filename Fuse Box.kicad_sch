@@ -630,13 +630,9 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Mechanical:MountingHole_Pad"
-			(pin_numbers
-				(hide yes)
-			)
+		(symbol "Mechanical:MountingHole"
 			(pin_names
 				(offset 1.016)
-				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom no)
@@ -644,7 +640,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "H"
-				(at 0 6.35 0)
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -653,8 +649,8 @@
 					)
 				)
 			)
-			(property "Value" "MountingHole_Pad"
-				(at 0 4.445 0)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -685,7 +681,7 @@
 					)
 				)
 			)
-			(property "Description" "Mounting Hole with connection"
+			(property "Description" "Mounting Hole without connection"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -707,7 +703,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "MountingHole*Pad*"
+			(property "ki_fp_filters" "MountingHole*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -718,9 +714,9 @@
 					)
 				)
 			)
-			(symbol "MountingHole_Pad_0_1"
+			(symbol "MountingHole_0_1"
 				(circle
-					(center 0 1.27)
+					(center 0 0)
 					(radius 1.27)
 					(stroke
 						(width 1.27)
@@ -728,26 +724,6 @@
 					)
 					(fill
 						(type none)
-					)
-				)
-			)
-			(symbol "MountingHole_Pad_1_1"
-				(pin input line
-					(at 0 -2.54 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
 					)
 				)
 			)
@@ -779,82 +755,22 @@
 		(uuid "3bf129f0-7f12-48ba-b361-16ee65ce4852")
 	)
 	(junction
-		(at 135.89 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "56209677-b09a-45ea-9bd9-91575a907514")
-	)
-	(junction
-		(at 135.89 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "59cbcdac-1c27-4b82-9575-1d69ae7d7c20")
-	)
-	(junction
-		(at 135.89 107.95)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "88759489-c909-41d4-8c1e-41fef6d99036")
-	)
-	(junction
 		(at 111.76 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9a89a292-1c6b-4479-8c2e-7006cdad247b")
 	)
 	(junction
-		(at 133.35 96.52)
+		(at 135.89 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a194b333-1294-4efb-9100-efb3757c940d")
-	)
-	(junction
-		(at 133.35 105.41)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a2655547-236a-4a70-98bd-f24e8ba4696c")
-	)
-	(junction
-		(at 111.76 91.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d4c1eacb-11bb-4727-acbd-ba8566c28884")
+		(uuid "cee135a5-8943-4f57-873f-e62778b57786")
 	)
 	(junction
 		(at 111.76 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f788f7e0-b5da-4152-837e-ba11bd9f9603")
-	)
-	(wire
-		(pts
-			(xy 135.89 93.98) (xy 135.89 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "01e368a6-b1f3-4775-9991-974edf80b005")
-	)
-	(wire
-		(pts
-			(xy 77.47 91.44) (xy 111.76 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0358547d-38de-4eee-90e0-226f27a23733")
-	)
-	(wire
-		(pts
-			(xy 135.89 99.06) (xy 135.89 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a22606a-0458-402d-a006-6239f01a01a6")
 	)
 	(wire
 		(pts
@@ -865,16 +781,6 @@
 			(type default)
 		)
 		(uuid "0d7ea9ca-3528-4625-8ead-3c4dcc3ea3f6")
-	)
-	(wire
-		(pts
-			(xy 109.22 87.63) (xy 109.22 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1704e762-6ffd-4023-ba54-45edb9266a5c")
 	)
 	(wire
 		(pts
@@ -908,17 +814,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 114.3) (xy 133.35 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23e395de-6376-4c13-9a12-ee6df8f7e722")
-	)
-	(wire
-		(pts
-			(xy 146.05 114.3) (xy 153.67 114.3)
+			(xy 146.05 111.76) (xy 153.67 111.76)
 		)
 		(stroke
 			(width 0)
@@ -935,16 +831,6 @@
 			(type default)
 		)
 		(uuid "312545eb-4edc-4c8c-bb2f-85f481d8d8be")
-	)
-	(wire
-		(pts
-			(xy 153.67 107.95) (xy 135.89 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33edd859-377a-439e-b494-7199fe511070")
 	)
 	(wire
 		(pts
@@ -978,17 +864,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 87.63) (xy 133.35 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4f7bcb80-dfc6-499a-a3a3-10540d58dcf9")
-	)
-	(wire
-		(pts
-			(xy 146.05 96.52) (xy 153.67 96.52)
+			(xy 146.05 93.98) (xy 153.67 93.98)
 		)
 		(stroke
 			(width 0)
@@ -998,27 +874,17 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 96.52) (xy 138.43 96.52)
+			(xy 133.35 93.98) (xy 138.43 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6125723e-977d-46fd-9f4d-b1e0af3956a4")
+		(uuid "694ecfe1-455a-43a7-8963-eb4c86d5cdd8")
 	)
 	(wire
 		(pts
-			(xy 133.35 105.41) (xy 138.43 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7148a4f7-920f-4d6f-ae02-0e0cedefac4c")
-	)
-	(wire
-		(pts
-			(xy 153.67 116.84) (xy 135.89 116.84)
+			(xy 111.76 114.3) (xy 153.67 114.3)
 		)
 		(stroke
 			(width 0)
@@ -1028,7 +894,17 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 123.19) (xy 111.76 114.3)
+			(xy 109.22 87.63) (xy 109.22 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74e8105a-587e-4547-9ade-d6316fe3d5c1")
+	)
+	(wire
+		(pts
+			(xy 111.76 114.3) (xy 111.76 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1068,7 +944,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 99.06) (xy 153.67 99.06)
+			(xy 135.89 96.52) (xy 153.67 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1078,33 +954,33 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 114.3) (xy 133.35 105.41)
+			(xy 133.35 87.63) (xy 133.35 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "905aac2f-6346-4a83-a6a9-dba564108191")
+		(uuid "8e0cc017-8ed5-4d37-ae27-4181ea1cbdc9")
 	)
 	(wire
 		(pts
-			(xy 166.37 93.98) (xy 135.89 93.98)
+			(xy 111.76 96.52) (xy 135.89 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9421fc6e-a1e1-41b0-9f7a-0c5c9a147f3e")
+		(uuid "8e1f71c9-90f7-448f-ac28-c0d003270d7f")
 	)
 	(wire
 		(pts
-			(xy 77.47 73.66) (xy 77.47 91.44)
+			(xy 109.22 111.76) (xy 138.43 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a0d127d3-0912-4492-b6ba-058dae36c65f")
+		(uuid "997c1c8a-80e5-4b0b-b98c-ed9bc9cb0c09")
 	)
 	(wire
 		(pts
@@ -1128,7 +1004,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 105.41) (xy 153.67 105.41)
+			(xy 146.05 102.87) (xy 153.67 102.87)
 		)
 		(stroke
 			(width 0)
@@ -1168,16 +1044,6 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 91.44) (xy 111.76 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6c1c639-8810-4f01-891e-857367b67910")
-	)
-	(wire
-		(pts
 			(xy 219.71 92.71) (xy 219.71 105.41)
 		)
 		(stroke
@@ -1185,6 +1051,16 @@
 			(type default)
 		)
 		(uuid "d3a3414d-8ab2-4739-9b91-ca65fb2e035c")
+	)
+	(wire
+		(pts
+			(xy 135.89 87.63) (xy 135.89 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6e533c6-6849-4e8a-bf40-3be3e138a0a1")
 	)
 	(wire
 		(pts
@@ -1198,13 +1074,23 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 116.84) (xy 135.89 107.95)
+			(xy 111.76 105.41) (xy 153.67 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dac506fa-b40d-49b0-b7a0-f7dbe52dbaa4")
+		(uuid "dbacbeb9-f4c5-4fe8-a48e-be34005e3417")
+	)
+	(wire
+		(pts
+			(xy 109.22 102.87) (xy 138.43 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dce97c79-f275-43cd-a815-980edab90aee")
 	)
 	(wire
 		(pts
@@ -1215,16 +1101,6 @@
 			(type default)
 		)
 		(uuid "e066da8b-548a-4fc9-b58a-1a37929368fb")
-	)
-	(wire
-		(pts
-			(xy 135.89 87.63) (xy 135.89 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1153528-ac03-42d0-a77c-af81e46dc994")
 	)
 	(wire
 		(pts
@@ -1248,16 +1124,6 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 105.41) (xy 133.35 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9f2dc15-0aee-4a9b-8a9a-69a8238e3542")
-	)
-	(wire
-		(pts
 			(xy 90.17 93.98) (xy 97.79 93.98)
 		)
 		(stroke
@@ -1268,7 +1134,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 87.63) (xy 111.76 91.44)
+			(xy 111.76 87.63) (xy 111.76 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1298,16 +1164,6 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 73.66) (xy 166.37 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f59974c0-a627-420c-8979-54391a996312")
-	)
-	(wire
-		(pts
 			(xy 109.22 120.65) (xy 109.22 111.76)
 		)
 		(stroke
@@ -1317,7 +1173,7 @@
 		(uuid "f85d141d-a63b-456d-b5b0-d00066d98ba6")
 	)
 	(label "+24V"
-		(at 133.35 91.44 0)
+		(at 109.22 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1326,39 +1182,29 @@
 		)
 		(uuid "60f87097-de60-407f-9537-8ad66ed78e54")
 	)
+	(label "GND"
+		(at 111.76 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "63f0096a-f0a1-4b68-a6e3-be67130a701b")
+	)
 	(label "+12V"
-		(at 109.22 90.17 0)
+		(at 133.35 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "8a5f98c7-fe60-42fe-b440-3809c7ac9324")
-	)
-	(label "GND2"
-		(at 135.89 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "96140131-cb98-495f-8b63-dafee3988c0c")
-	)
-	(label "GND1"
-		(at 111.76 101.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c10d7f27-ac6d-4a37-a1d8-17d8b34c4687")
+		(uuid "a41cdcf9-1cd9-4505-a760-17d5df39fed6")
 	)
 	(symbol
 		(lib_id "Device:Fuse")
-		(at 142.24 96.52 90)
+		(at 142.24 93.98 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1369,7 +1215,7 @@
 		(fields_autoplaced yes)
 		(uuid "013b2a83-6d33-427d-a714-71ff8402db72")
 		(property "Reference" "F5"
-			(at 142.24 90.17 90)
+			(at 142.24 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1379,7 +1225,7 @@
 			)
 		)
 		(property "Value" "Fuse"
-			(at 142.24 92.71 90)
+			(at 142.24 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1389,7 +1235,7 @@
 			)
 		)
 		(property "Footprint" "Footprints:3555-2_KEY"
-			(at 142.24 98.298 90)
+			(at 142.24 95.758 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1400,7 +1246,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 96.52 0)
+			(at 142.24 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1411,7 +1257,7 @@
 			)
 		)
 		(property "Description" "Fuse"
-			(at 142.24 96.52 0)
+			(at 142.24 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1438,7 +1284,7 @@
 	)
 	(symbol
 		(lib_id "Device:Fuse")
-		(at 142.24 105.41 90)
+		(at 142.24 102.87 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1449,7 +1295,7 @@
 		(fields_autoplaced yes)
 		(uuid "117a39d3-dbfa-4013-9966-f3ab6f8178b6")
 		(property "Reference" "F6"
-			(at 142.24 99.06 90)
+			(at 142.24 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1459,7 +1305,7 @@
 			)
 		)
 		(property "Value" "Fuse"
-			(at 142.24 101.6 90)
+			(at 142.24 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1469,7 +1315,7 @@
 			)
 		)
 		(property "Footprint" "Footprints:3555-2_KEY"
-			(at 142.24 107.188 90)
+			(at 142.24 104.648 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1480,7 +1326,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 105.41 0)
+			(at 142.24 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1491,7 +1337,7 @@
 			)
 		)
 		(property "Description" "Fuse"
-			(at 142.24 105.41 0)
+			(at 142.24 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1598,7 +1444,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 158.75 96.52 0)
+		(at 158.75 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1609,7 +1455,7 @@
 		(fields_autoplaced yes)
 		(uuid "18f568b6-c80f-4760-91ed-4687f6c4738e")
 		(property "Reference" "J7"
-			(at 161.29 96.5199 0)
+			(at 161.29 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1620,7 +1466,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x02"
-			(at 161.29 99.0599 0)
+			(at 161.29 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1631,7 +1477,7 @@
 			)
 		)
 		(property "Footprint" "Connector_AMASS:AMASS_XT60-M_1x02_P7.20mm_Vertical"
-			(at 158.75 96.52 0)
+			(at 158.75 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1642,7 +1488,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 96.52 0)
+			(at 158.75 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1653,7 +1499,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 158.75 96.52 0)
+			(at 158.75 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1752,6 +1598,158 @@
 			(project "Fuse Box"
 				(path "/5d89393f-4299-4e6d-bebd-094b3bcd8b02"
 					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 166.37 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "229ad924-5a91-4daf-989d-ccbaf0a20213")
+		(property "Reference" "H4"
+			(at 168.91 133.3499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 168.91 135.8899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+			(at 166.37 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 166.37 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Fuse Box"
+				(path "/5d89393f-4299-4e6d-bebd-094b3bcd8b02"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 87.63 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "337b2e15-81c3-4993-9c50-571b17071129")
+		(property "Reference" "H1"
+			(at 90.17 72.3899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 90.17 74.9299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+			(at 87.63 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.63 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 87.63 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Fuse Box"
+				(path "/5d89393f-4299-4e6d-bebd-094b3bcd8b02"
+					(reference "H1")
 					(unit 1)
 				)
 			)
@@ -1931,7 +1929,7 @@
 	)
 	(symbol
 		(lib_id "Device:Fuse")
-		(at 142.24 114.3 90)
+		(at 142.24 111.76 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1942,7 +1940,7 @@
 		(fields_autoplaced yes)
 		(uuid "4f2c51a8-5e44-4f38-936f-181686270a86")
 		(property "Reference" "F7"
-			(at 142.24 107.95 90)
+			(at 142.24 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1952,7 +1950,7 @@
 			)
 		)
 		(property "Value" "Fuse"
-			(at 142.24 110.49 90)
+			(at 142.24 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1962,7 +1960,7 @@
 			)
 		)
 		(property "Footprint" "Footprints:3555-2_KEY"
-			(at 142.24 116.078 90)
+			(at 142.24 113.538 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1973,7 +1971,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 114.3 0)
+			(at 142.24 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1984,7 +1982,7 @@
 			)
 		)
 		(property "Description" "Fuse"
-			(at 142.24 114.3 0)
+			(at 142.24 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2251,7 +2249,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 158.75 105.41 0)
+		(at 158.75 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2262,7 +2260,7 @@
 		(fields_autoplaced yes)
 		(uuid "713ae24d-271b-400a-ab10-9bea3ca10c08")
 		(property "Reference" "J8"
-			(at 161.29 105.4099 0)
+			(at 161.29 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2273,7 +2271,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x02"
-			(at 161.29 107.9499 0)
+			(at 161.29 105.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2284,7 +2282,7 @@
 			)
 		)
 		(property "Footprint" "Connector_AMASS:AMASS_XT60-M_1x02_P7.20mm_Vertical"
-			(at 158.75 105.41 0)
+			(at 158.75 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2295,7 +2293,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 105.41 0)
+			(at 158.75 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2306,7 +2304,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 158.75 105.41 0)
+			(at 158.75 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2415,7 +2413,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 158.75 114.3 0)
+		(at 158.75 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2426,7 +2424,7 @@
 		(fields_autoplaced yes)
 		(uuid "7596a13b-1711-4ab1-aa9b-5a86c5149b2b")
 		(property "Reference" "J9"
-			(at 161.29 114.2999 0)
+			(at 161.29 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2437,7 +2435,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x02"
-			(at 161.29 116.8399 0)
+			(at 161.29 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2448,7 +2446,7 @@
 			)
 		)
 		(property "Footprint" "Connector_AMASS:AMASS_XT60-M_1x02_P7.20mm_Vertical"
-			(at 158.75 114.3 0)
+			(at 158.75 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2459,7 +2457,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 114.3 0)
+			(at 158.75 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2470,7 +2468,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 158.75 114.3 0)
+			(at 158.75 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2741,8 +2739,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 77.47 71.12 0)
+		(lib_id "Mechanical:MountingHole")
+		(at 88.9 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2751,9 +2749,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c0c67dc2-80e6-441a-bb10-4a3896ee8071")
-		(property "Reference" "H1"
-			(at 80.01 68.5799 0)
+		(uuid "b559ea56-6382-4d34-9c08-77e3e0163411")
+		(property "Reference" "H3"
+			(at 91.44 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2763,8 +2761,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MountingHole_Pad"
-			(at 80.01 71.1199 0)
+		(property "Value" "MountingHole"
+			(at 91.44 134.6199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2774,8 +2772,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_DIN965_Pad"
-			(at 77.47 71.12 0)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+			(at 88.9 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2786,7 +2784,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 71.12 0)
+			(at 88.9 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2796,8 +2794,8 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole with connection"
-			(at 77.47 71.12 0)
+		(property "Description" "Mounting Hole without connection"
+			(at 88.9 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2806,14 +2804,87 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "1"
-			(uuid "0fe71bf3-b410-48b4-b244-6c819a2cfb2e")
 		)
 		(instances
 			(project "Fuse Box"
 				(path "/5d89393f-4299-4e6d-bebd-094b3bcd8b02"
-					(reference "H1")
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 167.64 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c102c69b-d657-486d-8216-8cbcd6d494eb")
+		(property "Reference" "H2"
+			(at 170.18 73.6599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 170.18 76.1999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+			(at 167.64 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 167.64 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Fuse Box"
+				(path "/5d89393f-4299-4e6d-bebd-094b3bcd8b02"
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -2973,85 +3044,6 @@
 			(project "Fuse Box"
 				(path "/5d89393f-4299-4e6d-bebd-094b3bcd8b02"
 					(reference "J6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 166.37 71.12 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e8aed668-5909-4b44-869a-9286dfa168b3")
-		(property "Reference" "H2"
-			(at 168.91 68.5799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole_Pad"
-			(at 168.91 71.1199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_DIN965_Pad"
-			(at 166.37 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 166.37 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole with connection"
-			(at 166.37 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d0b1af1b-218a-4df7-b01d-9746d61a413a")
-		)
-		(instances
-			(project "Fuse Box"
-				(path "/5d89393f-4299-4e6d-bebd-094b3bcd8b02"
-					(reference "H2")
 					(unit 1)
 				)
 			)
